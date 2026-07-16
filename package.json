@@ -1,0 +1,46 @@
+{
+    "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
+    "bugs": "https://github.com/ibi-group/isotropic-backoff/issues",
+    "dependencies": {
+        "isotropic-error": "~0.13.1",
+        "isotropic-later": "~0.14.0",
+        "isotropic-make": "~0.13.1",
+        "isotropic-pubsub": "~0.15.0",
+        "isotropic-timeout-cancel": "~0.0.0"
+    },
+    "description": "Wait a little longer after each failure, then eventually give up",
+    "devDependencies": {
+        "isotropic-dev-dependencies": "~0.3.1"
+    },
+    "engines": {
+        "node": "^26.5.0",
+        "npm": "^11.17.0"
+    },
+    "files": [
+        "lib"
+    ],
+    "homepage": "https://github.com/ibi-group/isotropic-backoff",
+    "keywords": [
+        "backoff",
+        "delay",
+        "exponential-backoff",
+        "fibonacci-backoff",
+        "isotropic",
+        "jitter",
+        "retry"
+    ],
+    "license": "BSD-3-Clause",
+    "main": "lib/backoff.js",
+    "name": "isotropic-backoff",
+    "repository": "github:ibi-group/isotropic-backoff",
+    "scripts": {
+        "lint": "eslint eslint.config.js lib test",
+        "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
+        "prepare": "node ./node_modules/isotropic-dev-dependencies/lib/install-git-hooks.js",
+        "prepublishOnly": "npm test",
+        "pretest": "npm run lint",
+        "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
+    },
+    "type": "module",
+    "version": "0.0.0"
+}
